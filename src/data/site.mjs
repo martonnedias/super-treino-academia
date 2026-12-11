@@ -23,8 +23,8 @@ export const colors = {
 
 const ph = (t) => `<span class="ph">[${t}]</span>`;
 
-// WhatsApp: números do Google Meu Negócio. confirmar:
-//  - Parque Jurema aparece com DDD (88) e o mesmo final de Renascença II (99442-7681).
+// WhatsApp: números do Google Meu Negócio. Parque Jurema e Renascença II
+// compartilham o mesmo número (86) 99442-7681, confirmado no cadastro público.
 export const units = [
   {
     slug: 'itarare',
@@ -58,12 +58,12 @@ export const units = [
     district: 'Extrema',
     cep: '64076-380',
     reference: '',
-    phone: '(88) 99442-7681',
-    waNumber: '5588994427681',
+    phone: '(86) 99442-7681',
+    waNumber: '5586994427681',
     rating: '4,6',
     reviews: 47,
     category: 'Academia',
-    confirm: ['DDD (88) e número igual ao de Renascença II', 'Endereço: Google diz “R. Des. Antero Resende”, Instagram diz “Rua 03”'],
+    confirm: [],
     sat: '16:00 às 19:30',
     satStart: '16:00',
     satNote: 'Sábado: 16:00 às 19:30',
@@ -87,7 +87,7 @@ export const units = [
     rating: '4,6',
     reviews: 76,
     category: 'Sala de fitness',
-    confirm: ['Número igual ao de Parque Jurema'],
+    confirm: [],
     sat: '16:00 às 19:30',
     satStart: '16:00',
     satNote: 'Sábado: 16:00 às 19:30',
